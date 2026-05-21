@@ -14,7 +14,6 @@ export default function Cell(props) {
             {props.isHead && <HeadSnake />}
             {props.isFood && <Food />}
             {props.isActive && <Active />}
-            <p>x{props.col} y{props.row} </p>
         </div>
     )
 }
